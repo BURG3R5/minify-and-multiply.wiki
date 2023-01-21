@@ -1,0 +1,1 @@
+With the extension installed, simply open the Command Palette and run the command `Play Minify and Multiply`
